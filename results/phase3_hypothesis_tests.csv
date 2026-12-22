@@ -1,0 +1,4 @@
+Test,Estimate,CI_95,Statistic,p_value,Effect_Size
+Welch t-test (Normal vs Dementia Fusiform),0.164,"[0.1294, 0.1987]",t=9.357,1.665e-16,d=1.203
+Two-Proportion z-test (Impairment Low vs High Fusiform),22.49%,"[17.47%, 27.50%]",z=8.537,0.000e+00,RR=2.15
+"One-Way ANOVA (Normal, MCI, Dementia Fusiform)",3 groups,See Tukey HSD,F=82.990 (Welch F=56.650),1.638e-34,eta^2=0.120

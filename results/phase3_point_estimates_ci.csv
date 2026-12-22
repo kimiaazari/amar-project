@@ -1,0 +1,4 @@
+Variable,Label,Mean,SD,SE,CI_95_Low,CI_95_High,CV_pct,Skewness
+ANIMALS,"Semantic Fluency: Animals (UDS, count/60s)",20.3741,6.3384,0.181,20.0189,20.7292,31.11,0.053
+LH_FUSIFORM_AVGTH,"Left Fusiform Thickness (MRI, mm)",2.5662,0.1523,0.0043,2.5577,2.5747,5.93,-1.046
+CDRSUM,"CDR Sum of Boxes (UDS, skewed)",0.7924,1.6215,0.0463,0.7016,0.8833,204.63,3.163
